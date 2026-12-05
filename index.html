@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Station System</title>
+    <link rel="stylesheet" href="/style.css">
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="weather-card">
+        <div class="header">
+            <i class="fas fa-cloud-sun-rain icon"></i>
+            <h1>Weather Station</h1>
+            <p>Enter the latest weather data</p>
+        </div>
+
+        <form action="/submit-weather" method="POST" class="weather-form">
+            <div class="input-group">
+                <label for="city"><i class="fas fa-city"></i> City Name</label>
+                <input type="text" id="city" name="city" placeholder="e.g. Mumbai, Delhi" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="temperature"><i class="fas fa-temperature-half"></i> Temperature (°C)</label>
+                <input type="number" id="temperature" name="temperature" placeholder="e.g. 32" required step="0.1">
+            </div>
+
+            <button type="submit">
+                <i class="fas fa-paper-plane"></i> Submit Data
+            </button>
+        </form>
+    </div>
+</body>
+</html>
